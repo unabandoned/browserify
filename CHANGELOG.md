@@ -1,5 +1,12 @@
 # Changelog
 
+## [17.3.3](https://github.com/unabandoned/browserify/compare/browserify-v17.3.2...browserify-v17.3.3) (2026-12-25)
+
+
+### Dependencies & maintenance
+
+* ship only runtime files ([#114](https://github.com/unabandoned/browserify/issues/114)) ([a6b8624](https://github.com/unabandoned/browserify/commit/a6b86246a6f09e9e6dcbc35ee4f6901d6723ca1f))
+
 ## [17.3.2](https://github.com/unabandoned/browserify/compare/browserify-v17.3.1...browserify-v17.3.2) (2026-10-09)
 
 
