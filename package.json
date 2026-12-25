@@ -2,10 +2,7 @@
   "name": "@unabandoned/browserify",
   "version": "17.3.2",
   "files": [
-    "CHANGELOG.md",
-    "assets",
     "bin",
-    "changelog.markdown",
     "index.js",
     "lib",
     "through.js"
