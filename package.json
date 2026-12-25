@@ -1,6 +1,6 @@
 {
   "name": "@unabandoned/browserify",
-  "version": "17.3.2",
+  "version": "17.3.3",
   "files": [
     "bin",
     "index.js",
